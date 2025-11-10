@@ -7,8 +7,8 @@ It covers data preprocessing, PCA dimensionality reduction, hyperparameter tunin
 ## 📊 Dataset
 - **Samples:** 150  
 - **Features:** Sepal length, Sepal width, Petal length, Petal width  
-- **Classes:** setosa, versicolor, virginica  
-
+- **Classes:** setosa, versicolor, virginica
+- 
 ## 🛠️ Installation
 ```bash
 git clone https://github.com/yourusername/knn-iris-classifier.git
@@ -66,5 +66,6 @@ python "KNN Clf.py"
 3.  Building and tuning a KNN model for classification tasks.
 
 4.  Measuring model performance with key evaluation metrics.
+
 
 5.  Presenting results clearly through visualizations.
